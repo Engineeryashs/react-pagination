@@ -1,0 +1,25 @@
+.pagination-container{
+background-color: gray;
+  margin:10px auto;
+  padding:10px 0;
+  display: flex;
+  justify-content: space-evenly;
+  width: 40vh;
+}
+.inside{
+  padding: 10px;
+  border:1px solid black;
+  border-radius: 100%;
+  cursor: pointer;
+}
+.productPage
+{
+  border:1px solid black;
+  margin:5px;
+  width:350px;
+}
+.product-container{
+  display: flex;
+  flex-wrap: wrap;
+ 
+}
